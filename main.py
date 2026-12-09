@@ -1,7 +1,7 @@
 """Sent at 11:59, Landed 12:04 — a deadline excuse for make.fun.
 
 Standard library only, fully deterministic. A sayable excuse with
-specific times and an understatement turn about the attachment.
+specific times and a quiet understatement about the attachment.
 """
 
 import os
