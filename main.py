@@ -1,13 +1,16 @@
-"""Sent at 11:59, Landed 12:04 — one line for make.fun bounty u-cukimbekk-best-excuse-wins-ff0b70e9.
+"""Sent at 11:59, Landed 12:04 — a deadline excuse for make.fun.
 
-Standard library only. Fully deterministic: the same bytes on every run.
-A sayable deadline excuse with specific times and an understatement turn.
+Standard library only, fully deterministic. A sayable excuse with
+specific times and an understatement turn about the attachment.
 """
 
 import os
 from pathlib import Path
 
-LINE = 'I hit send at 11:59 and watched the attachment finish at 12:04, buffering like it knew my career was in there.'
+LINE = (
+    "I hit send at 11:59 and watched the attachment finish at 12:04, "
+    "buffering like it knew my career was in there."
+)
 MAX_CHARS = 140
 
 
